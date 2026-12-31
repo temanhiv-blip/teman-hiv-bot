@@ -1,4 +1,2 @@
 python-telegram-bot[webhooks]==20.8
-gspread
-oauth2client
-python-dotenv
+gspread==6.2.1
